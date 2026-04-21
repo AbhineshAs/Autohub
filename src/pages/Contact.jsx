@@ -59,18 +59,18 @@ const Contact = () => {
     return (
         <div className="home-wrapper Autohub-theme">
             {/* --- HERO SECTION --- */}
-            <section className="bg-dark section-padding" style={{paddingTop: '12rem'}}>
+            <section className="bg-dark section-padding" style={{ paddingTop: '12rem' }}>
                 <div className="container">
                     <div className="wwd-split-layout">
                         <div className="reveal-on-scroll">
                             <span className="tv-badge">CONTACT US</span>
-                            <h1>
-                                <span className="scroll-fill-text fill-accent">Let's Craft Your</span> <br />
-                                <span className="scroll-fill-text fill-main-light">Digital Strategy</span>
+                            <h1 className="main-heading-standard">
+                                <span className="text-teal-combo">Let's Craft Your Digital Strategy</span>
                             </h1>
+
                             <p className="text-white opacity-80 max-600">
-                                Get in touch with us to transform your ideas into reality. 
-                                Whether you're looking for enterprise modernization or AI-driven growth 
+                                Get in touch with us to transform your ideas into reality.
+                                Whether you're looking for enterprise modernization or AI-driven growth
                                 strategies, our experts are here to help.
                             </p>
                         </div>
@@ -90,12 +90,12 @@ const Contact = () => {
                     <div className="wwd-split-layout">
                         <div className="reveal-on-scroll">
                             <span className="tv-badge">SEND A MESSAGE</span>
-                            <h2 className="section-title">
-                                <span className="scroll-fill-text fill-accent">Have a Project?</span> <br />
-                                <span className="scroll-fill-text fill-main-dark">Let's Connect</span>
+                            <h2 className="section-title main-heading-standard">
+                                <span className="text-teal-combo">Have a Project? Let's Connect</span>
                             </h2>
+
                             <p className="text-muted">Fill in your details, and our technical consultants will reach out within 24 hours.</p>
-                            
+
                             <div className="contact-quick-info">
                                 <div className="q-item">
                                     <Mail size={20} className="text-secondary" />
@@ -107,7 +107,7 @@ const Contact = () => {
                                 </div>
                             </div>
                         </div>
-                        
+
                         <div className="reveal-on-scroll stagger-1">
                             <form className="tv-contact-form">
                                 <div className="form-grid">
@@ -127,13 +127,13 @@ const Contact = () => {
             <section className="bg-light section-padding">
                 <div className="container">
                     <div className="section-header centered mb-5">
-                        <span className="tv-badge justify-center">GLOBAL PRESENCE</span>
-                        <h2 className="section-title">
-                            <span className="scroll-fill-text fill-accent">Our Global</span> <br />
-                            <span className="scroll-fill-text fill-main-dark">Offices</span>
+                        <span className="tv-badge justify-center">GLOBAL PRESENCE</span><br />
+                        <h2 className="section-title main-heading-standard">
+                            <span className="text-teal-combo">Our Global Offices</span>
                         </h2>
+
                     </div>
-                    
+
                     <div className="tv-locations-grid">
                         {locations.map((loc, i) => (
                             <LocationCard key={i} {...loc} index={i} />

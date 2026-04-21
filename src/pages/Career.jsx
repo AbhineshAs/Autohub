@@ -41,17 +41,17 @@ const Career = () => {
     return (
         <div className="home-wrapper Autohub-theme">
             {/* --- HERO SECTION --- */}
-            <section className="bg-flow-dark section-padding" style={{paddingTop: '12rem'}}>
+            <section className="bg-flow-dark section-padding" style={{ paddingTop: '12rem' }}>
                 <div className="container">
                     <div className="wwd-split-layout">
                         <div className="reveal-on-scroll">
                             <span className="tv-badge">CAREERS</span>
-                            <h1>
-                                <span className="scroll-fill-text fill-accent">Build Your Future</span> <br />
-                                <span className="scroll-fill-text fill-main-light">at a Great Place to Work</span>
+                            <h1 className="main-heading-standard">
+                                <span className="text-teal-combo">Build Your Future at a Great Place to Work</span>
                             </h1>
+
                             <p className="opacity-80 max-600">
-                                Join a "Great Place to Work-Certified™" organization where innovation meets 
+                                Join a "Great Place to Work-Certified™" organization where innovation meets
                                 a high-trust, high-performance culture. Empowering every individual to lead and learn.
                             </p>
                             <div className="hero-actions">
@@ -79,14 +79,14 @@ const Career = () => {
                             </div>
                         </div>
                         <div className="reveal-on-scroll stagger-1">
-                            <span className="tv-badge">LIFE AT AUTOHUB</span>
-                            <h2>
-                                <span className="scroll-fill-text fill-accent">Feel the Joy</span> <br />
-                                <span className="scroll-fill-text fill-main-dark">of Work</span>
+                            <span className="tv-badge">LIFE AT AUTOHUB</span><br></br>
+                            <h2 className="main-heading-standard">
+                                <span className="text-teal-combo">Feel the Joy of Work</span>
                             </h2>
+
                             <p className="text-muted">
-                                We value creativity, collaboration, and professional growth. 
-                                Our workplace is built on mutual respect and commitment to excellence. 
+                                We value creativity, collaboration, and professional growth.
+                                Our workplace is built on mutual respect and commitment to excellence.
                                 We don't just build software; we build careers and lifelong friendships.
                             </p>
                             <div className="val-pillars">
@@ -112,11 +112,11 @@ const Career = () => {
             <section className="bg-light section-padding">
                 <div className="container">
                     <div className="section-header centered mb-5">
-                        <span className="tv-badge justify-center">OUR PERKS</span>
-                        <h2 className="section-title">
-                            <span className="scroll-fill-text fill-accent">Why Join</span> <br />
-                            <span className="scroll-fill-text fill-main-dark">Us?</span>
+                        <span className="tv-badge justify-center">OUR PERKS</span><br />
+                        <h2 className="section-title main-heading-standard">
+                            <span className="text-teal-combo">Why Join Us?</span>
                         </h2>
+
                     </div>
                     <div className="tv-benefits-grid">
                         {benefits.map((b, i) => (
@@ -130,13 +130,13 @@ const Career = () => {
             <section className="section-padding">
                 <div className="container">
                     <div className="section-header centered mb-5">
-                        <span className="tv-badge justify-center">OPEN POSITIONS</span>
-                        <h2 className="section-title">
-                            <span className="scroll-fill-text fill-accent">Choose Your</span> <br />
-                            <span className="scroll-fill-text fill-main-dark">Opportunity</span>
+                        <span className="tv-badge justify-center">OPEN POSITIONS</span><br />
+                        <h2 className="section-title main-heading-standard">
+                            <span className="text-teal-combo">Choose Your Opportunity</span>
                         </h2>
+
                     </div>
-                    
+
                     <div className="job-cat-list">
                         {jobCategories.map((cat, i) => (
                             <div key={i} className="job-cat-item reveal-on-scroll">

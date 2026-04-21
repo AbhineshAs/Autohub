@@ -46,29 +46,6 @@
     width: 100%;
 }
 
-.tv-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    color: var(--secondary);
-    font-weight: 800;
-    font-size: 0.8rem;
-    letter-spacing: 0.1em;
-    margin-bottom: 1.5rem;
-    position: relative;
-    padding-left: 30px;
-}
-
-.tv-badge::before {
-    content: '';
-    position: absolute;
-    left: 0;
-    top: 50%;
-    width: 20px;
-    height: 2px;
-    background: var(--secondary);
-    transform: translateY(-50%);
-}
 
 .section-title {
     font-size: 2.75rem;

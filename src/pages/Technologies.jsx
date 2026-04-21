@@ -95,10 +95,10 @@ const Technologies = () => {
                         <div className="hero-grid">
                             <div className="hero-text reveal-on-scroll">
                                 <span className="tv-badge">TECHNOLOGY</span>
-                                <h1 className="display-title">
-                                    <span className="scroll-fill-text fill-accent with-shimmer">Future-Proof</span> <br />
-                                    <span className="scroll-fill-text fill-main-dark">Digital Solutions</span>
+                                <h1 className="display-title main-heading-standard">
+                                    <span className="text-teal-combo">Future-Proof Digital Solutions</span>
                                 </h1>
+
                                 <p className="section-subtext">
                                     We help you build powerful digital solutions with ColdFusion, Python, .NET, Go, Java, 
                                     JavaScript, AWS, Azure, PHP, iOS, and Kotlin delivering seamless performance 
@@ -130,10 +130,10 @@ const Technologies = () => {
                             <div className="why-text reveal-on-scroll stagger-1">
                                 <div className="section-header">
                                     <span className="tv-badge">→ WHY CHOOSE US</span>
-                                    <h2 className="section-title">
-                                        <span className="scroll-fill-text fill-accent with-shimmer">Innovative & Reliable</span> <br />
-                                        <span className="scroll-fill-text fill-main-dark">Technology Solutions</span>
+                                    <h2 className="section-title main-heading-standard">
+                                        <span className="text-teal-combo">Innovative & Reliable Technology Solutions</span>
                                     </h2>
+
                                     <p className="section-subtext">
                                         We specialize in cutting-edge IT solutions designed to enhance efficiency, 
                                         security, and scalability for businesses of all sizes.
@@ -169,7 +169,10 @@ const Technologies = () => {
                             <div key={idx} className="tech-category-group">
                                 <div className="category-header reveal-on-scroll">
                                     <span className="cat-badge">→ {cat.subtitle}</span>
-                                    <h2 className="cat-title scroll-fill-text scroll-fill-dark">{cat.title}</h2>
+                                    <h2 className="cat-title main-heading-standard">
+                                      <span className="text-teal-combo">{cat.title}</span>
+                                    </h2>
+
                                 </div>
                                 <div className="tech-tiles-grid">
                                     {cat.items.map((item, i) => (
@@ -196,7 +199,10 @@ const Technologies = () => {
                             <div className="consult-form-wrap reveal-on-scroll stagger-1">
                                 <div className="section-header">
                                     <span className="tv-badge">→ TALK TO US</span>
-                                    <h2 className="section-title scroll-fill-text scroll-fill-light">Crafting digital strategies that work</h2>
+                                    <h2 className="section-title main-heading-standard">
+                                      <span className="text-teal-combo">Crafting digital strategies that work</span>
+                                    </h2>
+
                                 </div>
                                 <form className="compact-form">
                                     <div className="form-group">

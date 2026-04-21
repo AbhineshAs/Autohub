@@ -120,10 +120,10 @@ const WhatWeDo = () => {
                 <div className="container">
                     <div className="hero-cinematic-content reveal-on-scroll">
                         <span className="tv-badge">OUR SERVICES</span>
-                        <h1>
-                            <span className="scroll-fill-text fill-accent">Innovative & Scalable</span> <br /> 
-                            <span className="scroll-fill-text fill-main-light">Technology Solutions</span>
+                        <h1 className="main-heading-standard">
+                            <span className="text-teal-combo">Innovative & Scalable Technology Solutions</span>
                         </h1>
+
                         <p className="max-600">
                             We offer cutting-edge solutions tailored to your industry, 
                             empowering businesses to thrive in a dynamic digital landscape. 
@@ -165,10 +165,10 @@ const WhatWeDo = () => {
                     <div className="wwd-split-layout">
                         <div className="wwd-val-text reveal-on-scroll">
                             <span className="tv-badge">WHY CHOOSE US?</span>
-                            <h2>
-                                <span className="scroll-fill-text fill-accent">Driving Transformation</span> <br />
-                                <span className="scroll-fill-text fill-main-dark">with Unmatched Competencies</span>
+                            <h2 className="main-heading-standard">
+                                <span className="text-teal-combo">Driving Transformation with Unmatched Competencies</span>
                             </h2>
+
                             <p className="text-muted">
                                 With over a decade of expertise serving global clients, we combine 
                                 deep domain knowledge with innovative technologies like AI, Web, 
@@ -213,10 +213,10 @@ const WhatWeDo = () => {
             <section className="wwd-categories bg-light section-padding">
                 <div className="container">
                     <div className="section-header centered mb-5">
-                        <h2 className="section-title">
-                            <span className="scroll-fill-text fill-accent">Our Core Service</span> <br />
-                            <span className="scroll-fill-text fill-main-dark">Capabilities</span>
+                        <h2 className="section-title main-heading-standard">
+                            <span className="text-teal-combo">Our Core Service Capabilities</span>
                         </h2>
+
                         <p className="section-subtext">Comprehensive technology services designed to navigate complex digital terrain.</p>
                     </div>
                     
@@ -234,10 +234,10 @@ const WhatWeDo = () => {
                     <div className="tv-cta-flow-grid reveal-on-scroll">
                         <div className="cta-flow-text">
                             <span className="tv-badge">READY TO START?</span>
-                            <h2 className="text-white">
-                                <span className="scroll-fill-text fill-accent">Need a winning</span> <br />
-                                <span className="scroll-fill-text fill-main-light">digital strategy?</span>
+                            <h2 className="text-white main-heading-standard">
+                                <span className="text-teal-combo">Need a winning digital strategy?</span>
                             </h2>
+
                             <p className="text-white opacity-70">Describe your project and let our experts build the future.</p>
                         </div>
                         <div className="cta-flow-action">

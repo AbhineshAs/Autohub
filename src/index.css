@@ -12,6 +12,11 @@
   --bg-secondary-dark: #020D18;
   --border: #E5E7EB;
   
+  /* New Teal Combo Colors */
+  --teal-light: #43e0db;
+  --teal-dark: #086360;
+
+  
   --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
   
   /* Premium Visual Tokens */
@@ -49,16 +54,41 @@ h1, h2, h3, h4 {
   font-weight: 800;
   line-height: 1.1;
   color: var(--text-main);
-  transition: var(--transition-smooth);
+  transition: none; /* Removed transition for static feel */
 }
 
-/* Ensure headings inside dark sections inherit light color */
-:where(.bg-dark, .bg-secondary-dark, .tv-hero, .bg-flow-dark) h1,
-:where(.bg-dark, .bg-secondary-dark, .tv-hero, .bg-flow-dark) h2,
-:where(.bg-dark, .bg-secondary-dark, .bg-flow-dark) h3,
-:where(.bg-dark, .bg-secondary-dark, .bg-flow-dark) h4 {
+/* Standardized Main Heading Style */
+.main-heading-standard {
+  background-color: transparent;
+  padding: 0;
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+
+/* Static Dual Tone Utility */
+.text-teal-combo {
+  display: inline;
+  background: linear-gradient(90deg, var(--teal-light) 0%, var(--teal-dark) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  padding: 0;
+}
+
+
+
+/* Ensure headings and text inside dark sections inherit light color */
+:where(.bg-dark, .bg-secondary-dark, .tv-hero, .bg-flow-dark, .bg-black) h1:not(.main-heading-standard),
+:where(.bg-dark, .bg-secondary-dark, .tv-hero, .bg-flow-dark, .bg-black) h2:not(.main-heading-standard),
+:where(.bg-dark, .bg-secondary-dark, .bg-flow-dark, .bg-black) h3,
+:where(.bg-dark, .bg-secondary-dark, .bg-flow-dark, .bg-black) h4,
+:where(.bg-dark, .bg-secondary-dark, .tv-hero, .bg-flow-dark, .bg-black) p,
+:where(.bg-dark, .bg-secondary-dark, .tv-hero, .bg-flow-dark, .bg-black) span:not(.text-teal-combo):not(.tv-badge) {
   color: #FFFFFF !important;
 }
+
+
 
 .text-gradient, .heading-dual span {
   background: linear-gradient(135deg, #00D1FF 0%, #007cf0 100%);
@@ -93,7 +123,32 @@ img {
   transition: var(--transition-smooth);
 }
 
-/* Base Layout Helpers */
+.tv-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--teal-light) !important;
+  font-weight: 800;
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  margin-bottom: 1rem;
+  position: relative;
+  padding-left: 28px;
+  text-transform: uppercase;
+}
+
+.tv-badge::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 18px;
+  height: 2px;
+  background: var(--teal-light);
+  transform: translateY(-50%);
+}
+
+
 .container {
   width: 100%;
   max-width: 1140px;
@@ -298,9 +353,23 @@ img {
 }
 
 .reveal-visible .scroll-fill-text,
-.reveal-visible.scroll-fill-text {
+.reveal-visible.scroll-fill-text,
+.scroll-fill-text {
     background-size: 100% 100% !important;
+    -webkit-text-fill-color: inherit !important;
+    color: var(--teal-dark) !important;
+    transition: none !important;
 }
+
+/* Override fill-accent and fill-main-dark for the new combo */
+.fill-accent {
+  color: var(--teal-light) !important;
+}
+
+.fill-main-dark, .fill-main-light {
+  color: var(--teal-dark) !important;
+}
+
 
 /* Specific Phantom Stroke logic */
 .phantom-stroke-dark { -webkit-text-stroke: 1px rgba(0, 48, 87, 0.15); }

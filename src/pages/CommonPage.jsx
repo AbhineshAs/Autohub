@@ -13,10 +13,11 @@ const CommonPage = ({ title }) => {
       <section className="bg-flow-dark section-padding" style={{paddingTop: '12rem'}}>
         <div className="container">
           <div className="reveal-on-scroll">
-            <span className="badge">Auto Hub | {title}</span>
-            <h1 className="scroll-fill-text scroll-fill-light">
-              <span className="text-accent">{firstHalf}</span> <br />{secondHalf}
+            <span className="tv-badge">Auto Hub | {title}</span>
+            <h1 className="main-heading-standard">
+              <span className="text-teal-combo">{title}</span>
             </h1>
+
             <p className="hero-subtext reveal-on-scroll reveal-blur stagger-2" style={{color: 'white'}}>
               Discover how we are driving the future of mobility through excellence in {title.toLowerCase()}.
             </p>

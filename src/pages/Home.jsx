@@ -125,10 +125,12 @@ const Home = () => {
                     </div>
                     <div className="container tv-hero-container">
                         <div className="tv-hero-content reveal-on-scroll reveal-visible">
-                            <h1 className="reveal-on-scroll reveal-perspective reveal-visible" style={heroStyle}>
-                                <span className="scroll-fill-text fill-accent with-shimmer">Enterprise Modernization</span> <br />
-                                <span className="scroll-fill-text fill-main-light">& Mobility</span>
+                            <span className="tv-badge">AUTO HUB MOBILITY</span>
+                            <h1 className="main-heading-standard">
+                                <span className="text-teal-combo">Enterprise Modernization & Mobility</span>
                             </h1>
+
+
                             <p className="tv-hero-lead reveal-on-scroll reveal-blur reveal-visible stagger-1">
                                 Transforming systems into agile, future-ready applications. Autohub empowers enterprises to unlock smarter growth in the digital era.
                             </p>
@@ -145,10 +147,10 @@ const Home = () => {
                         <div className="tv-split-layout">
                             <div className="tv-who-text reveal-on-scroll">
                                 <span className="tv-badge">WHO WE ARE</span>
-                                <h2 className="section-title">
-                                    <span className="scroll-fill-text fill-accent">Driving innovation,</span> <br />
-                                    <span className="scroll-fill-text fill-main-dark">together</span>
+                                <h2 className="section-title main-heading-standard">
+                                    <span className="text-teal-combo">Driving innovation, together</span>
                                 </h2>
+
 
                                 <div className="tv-feature-list">
                                     <div className="tv-feature-item stagger-1">
@@ -206,19 +208,19 @@ const Home = () => {
                     <div className="container">
                         <div className="counters-grid">
                             <div className="counter-item reveal-on-scroll">
-                                <span className="c-num"><AnimatedCounter target={2000} suffix="+" /></span>
+                                <span className="c-num"><AnimatedCounter target={50} suffix="+" /></span>
                                 <span className="c-label">Projects Completed</span>
                             </div>
                             <div className="counter-item reveal-on-scroll stagger-1">
-                                <span className="c-num"><AnimatedCounter target={1000} suffix="+" /></span>
+                                <span className="c-num"><AnimatedCounter target={10} suffix="+" /></span>
                                 <span className="c-label">Global Clients</span>
                             </div>
                             <div className="counter-item reveal-on-scroll stagger-2">
-                                <span className="c-num"><AnimatedCounter target={30} suffix="+" /></span>
+                                <span className="c-num"><AnimatedCounter target={3} suffix="+" /></span>
                                 <span className="c-label">Countries Served</span>
                             </div>
                             <div className="counter-item reveal-on-scroll stagger-3">
-                                <span className="c-num"><AnimatedCounter target={15} suffix="+" /></span>
+                                <span className="c-num"><AnimatedCounter target={2} suffix="+" /></span>
                                 <span className="c-label">Years of Expertise</span>
                             </div>
                         </div>
@@ -230,42 +232,47 @@ const Home = () => {
                 <section className="section-padding tv-insights bg-light">
                     <div className="container">
                         <div className="section-header centered">
-                            <span className="tv-badge">OUR INSIGHTS</span>
-                            <h2 className="section-title">
-                                <span className="scroll-fill-text fill-accent">Transforming Ideas</span> <br />
-                                <span className="scroll-fill-text fill-main-dark">Into Reality</span>
+                            <span className="tv-badge">OUR INSIGHTS</span><br />
+                            <h2 className="section-title main-heading-standard">
+                                <span className="text-teal-combo">Transforming Ideas Into Reality</span>
                             </h2>
+
                             <p className="section-subtext">Our expertise reflected through successful projects.</p>
                         </div>
 
                         <div className="tv-insights-grid reveal-on-scroll">
                             {[
                                 {
-                                    title: 'Streamlining Agricultural Trade: AI-Enabled E-Commerce',
-                                    category: 'AGRITECH',
-                                    img: 'https://images.unsplash.com/photo-1595152772835-219674b2a8a6?auto=format&fit=crop&w=800&q=80'
-                                },
-                                {
-                                    title: 'Real Estate Surveyor Platform: Property Inspections',
-                                    category: 'REAL ESTATE',
-                                    img: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=800&q=80'
-                                },
-                                {
-                                    title: 'Healthcare Advancement: Advanced Records Platform',
+                                    title: 'Krystal Aligners',
                                     category: 'HEALTHCARE',
-                                    img: 'https://images.unsplash.com/photo-1576091160550-217359f41f4a?auto=format&fit=crop&w=800&q=80'
+                                    img: 'https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=800&q=80',
+                                    link: 'https://krystalaligners.com/'
+                                },
+                                {
+                                    title: 'Better Serv Real Estate',
+                                    category: 'REAL ESTATE',
+                                    img: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=800&q=80',
+                                    link: 'https://better-servrealestate.vercel.app/'
+                                },
+                                {
+                                    title: 'SurEats Food Delivery',
+                                    category: 'RETAIL',
+                                    img: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80',
+                                    link: 'https://sureats.in/'
                                 }
                             ].map((item, idx) => (
-                                <div key={idx} className={`tv-insight-card stagger-${idx + 1}`}>
+                                <a href={item.link} target="_blank" rel="noopener noreferrer" key={idx} className={`tv-insight-card stagger-${idx + 1}`} style={{ textDecoration: 'none' }}>
                                     <div className="insight-img-wrap">
                                         <img src={item.img} alt={item.title} />
                                         <div className="insight-overlay">
                                             <span className="category">{item.category}</span>
                                             <h4>{item.title}</h4>
-                                            <a href="#" className="read-more">See Case Study <ArrowRight size={16} /></a>
+                                            <div className="read-more" style={{ color: 'white', display: 'flex', alignItems: 'center', gap: '0.3rem', fontWeight: '600' }}>
+                                                Visit Website <ArrowRight size={16} />
+                                            </div>
                                         </div>
                                     </div>
-                                </div>
+                                </a>
                             ))}
                         </div>
                         <div className="centered-btn-row">
@@ -279,10 +286,10 @@ const Home = () => {
                     <div className="container">
                         <div className="section-header">
                             <span className="tv-badge">INDUSTRIES WE TRANSFORM</span>
-                            <h2 className="section-title">
-                                <span className="scroll-fill-text fill-accent">Tailored solutions</span> <br />
-                                <span className="scroll-fill-text fill-main-dark">for every sector</span>
+                            <h2 className="section-title main-heading-standard">
+                                <span className="text-teal-combo">Tailored solutions for every sector</span>
                             </h2>
+
                             <p className="section-subtext">We understand the unique needs of every industry. Our strategies are built to deliver measurable impact.</p>
                         </div>
 
@@ -314,10 +321,11 @@ const Home = () => {
                 <section className="section-padding tv-services bg-dark">
                     <div className="container">
                         <div className="section-header centered">
-                            <span className="tv-badge">OUR SERVICES</span>
-                            <h2 className="section-title text-white">
-                                <span className="text-accent">Specialized services</span> we offer
+                            <span className="tv-badge">OUR SERVICES</span><br />
+                            <h2 className="section-title text-teal-combo main-heading-standard">
+                                Specialized services we offer
                             </h2>
+
                             <p className="section-subtext text-muted">Explore our comprehensive IT services designed to accelerate your business growth.</p>
                         </div>
                         <div className="tv-services-grid reveal-on-scroll">
@@ -380,9 +388,10 @@ const Home = () => {
                     <div className="container">
                         <div className="centered mb-5">
                             <span className="tv-op-badge">→ WE OPERATE</span>
-                            <h2 className="section-title scroll-fill-text scroll-fill-light">
-                                <span className="text-accent">Our Global</span> Footprint
+                            <h2 className="section-title main-heading-standard">
+                                <span className="text-teal-combo">Our Global Footprint</span>
                             </h2>
+
                         </div>
                         <div className="tv-map-wrap reveal-on-scroll">
                             <img src={mapImg} alt="Global Presence" />
@@ -426,10 +435,10 @@ const Home = () => {
                         <div className="tv-contact-grid">
                             <div className="tv-contact-info reveal-on-scroll">
                                 <span className="tv-badge">TALK TO US</span>
-                                <h2 className="section-title">
-                                    <span className="scroll-fill-text fill-accent">Crafting digital strategies</span> <br />
-                                    <span className="scroll-fill-text fill-main-light">that work</span>
+                                <h2 className="section-title main-heading-standard">
+                                    <span className="text-teal-combo">Crafting digital strategies that work</span>
                                 </h2>
+
                                 <div className="contact-person">
                                     <div className="p-avatar">AD</div>
                                     <div>

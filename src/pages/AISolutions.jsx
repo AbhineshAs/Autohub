@@ -8,10 +8,10 @@ const AISolutions = () => {
         <div className="container">
           <div className="reveal-on-scroll">
             <span className="tv-badge">Auto Hub AI</span>
-            <h1>
-                <span className="scroll-fill-text fill-accent">AI Solutions for</span> <br />
-                <span className="scroll-fill-text fill-main-light">the Future of Mobility.</span>
+            <h1 className="main-heading-standard">
+                <span className="text-teal-combo">AI Solutions for the Future of Mobility.</span>
             </h1>
+
             <p className="opacity-80 max-600" style={{color: 'white'}}>
               From generative design to autonomous intelligence, we build the algorithms that drive the next generation of transportation.
             </p>
@@ -23,10 +23,10 @@ const AISolutions = () => {
       <section className="section-padding">
         <div className="container">
           <div className="section-header reveal-on-scroll">
-            <h2 className="section-title">
-                <span className="scroll-fill-text fill-accent">Our AI</span> <br />
-                <span className="scroll-fill-text fill-main-dark">Pillars</span>
+            <h2 className="section-title main-heading-standard">
+                <span className="text-teal-combo">Our AI Pillars</span>
             </h2>
+
           </div>
           <div className="card-grid">
             <div className="capability-card reveal-on-scroll stagger-1">
@@ -50,10 +50,10 @@ const AISolutions = () => {
         <div className="container">
           <div className="impact-grid reveal-on-scroll">
             <div className="impact-text">
-              <h2>
-                <span className="scroll-fill-text fill-accent">Generative AI:</span> <br />
-                <span className="scroll-fill-text fill-main-light">The New Architect</span>
+              <h2 className="main-heading-standard">
+                <span className="text-teal-combo">Generative AI: The New Architect</span>
               </h2>
+
               <p className="opacity-80" style={{color: 'white'}}>We leverage Large Language Models and Diffusion models to revolutionize HMI (Human-Machine Interface) and engineering workflows.</p>
               <ul className="card-list" style={{color: 'white', marginBottom: '2rem'}}>
                 <li>NLP-Powered Voice Assistants</li>
