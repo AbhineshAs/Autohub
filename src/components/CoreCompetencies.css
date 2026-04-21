@@ -1,0 +1,210 @@
+/* CoreCompetencies.css - Realistic Bento Grid Expansion */
+
+.tv-core-competencies {
+    background-color: var(--bg-white) !important;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.display-title {
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin-bottom: 1.5rem;
+}
+
+/* --- Bento Grid Layout --- */
+.tv-bento-grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-auto-rows: 280px; /* Reduced base row height */
+    gap: 2rem;
+    margin-top: 4rem;
+}
+
+/* Card Sizes (Spans) */
+.span-large { grid-column: span 8; grid-row: span 2; }
+.span-medium { grid-column: span 4; grid-row: span 2; }
+.span-wide { grid-column: span 12; grid-row: span 1; }
+
+.tv-bento-card {
+    position: relative;
+    border-radius: 2.5rem;
+    overflow: hidden;
+    background: #041C32;
+    transform-style: preserve-3d;
+    cursor: pointer;
+}
+
+/* --- Background & Overlay --- */
+.card-bg-wrapper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+.card-bg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.5; /* Slightly more opaque for realistic pics */
+    filter: brightness(0.6) saturate(1.1);
+    transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1), filter 0.5s ease;
+}
+
+.card-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(4, 28, 50, 0.1) 0%, rgba(4, 28, 50, 0.9) 100%);
+    z-index: 1;
+}
+
+/* --- Content Layers --- */
+.card-content {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    padding: 3.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 1.5rem;
+    transform: translateZ(30px);
+}
+
+.card-header {
+    max-width: 90%;
+}
+
+.card-title {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #FFFFFF;
+    margin-bottom: 0.5rem;
+}
+
+.card-desc {
+    color: var(--secondary);
+    font-size: 1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 1rem;
+}
+
+.card-body {
+    margin-bottom: 1rem;
+}
+
+.capability-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.capability-list li {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.capability-list li::before {
+    content: "→";
+    color: var(--secondary);
+    font-weight: 800;
+}
+
+/* --- Tech Stack Tags --- */
+.card-tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    opacity: 0.7;
+    transition: all 0.5s ease;
+}
+
+.tech-tag {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    padding: 0.4rem 0.8rem;
+    border-radius: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #FFFFFF;
+    font-size: 0.8rem;
+    font-weight: 600;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.card-footer {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    margin-top: 1rem;
+}
+
+.learn-more {
+    font-size: 0.85rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    color: #FFFFFF;
+    border-bottom: 1px solid var(--secondary);
+    padding-bottom: 2px;
+}
+
+/* --- Hover Interactive Effects --- */
+.tv-bento-card:hover .card-bg {
+    filter: brightness(0.8) saturate(1.3);
+    transform: scale(1.08);
+}
+
+.tv-bento-card:hover .card-tech-stack {
+    opacity: 1;
+}
+
+.tv-bento-card:hover .card-footer {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.tv-bento-card:hover {
+    box-shadow: 0 40px 80px rgba(0, 0, 0, 0.3);
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 1200px) {
+    .span-large { grid-column: span 12; }
+    .span-medium { grid-column: span 6; }
+    .tv-bento-grid { grid-auto-rows: 250px; }
+}
+
+@media (max-width: 768px) {
+    .tv-bento-grid {
+        grid-template-columns: 1fr;
+        grid-auto-rows: auto;
+        gap: 1.5rem;
+    }
+    
+    .span-large, .span-medium, .span-wide {
+        grid-column: span 1;
+        grid-row: span 1;
+    }
+
+    .card-content {
+        padding: 2.5rem;
+        min-height: 400px;
+    }
+
+    .display-title { font-size: 2.5rem !important; }
+}

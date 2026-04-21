@@ -1,0 +1,91 @@
+/* Career.css - Standardized Premium Layout */
+
+.wwd-split-layout.invert {
+    grid-template-columns: 1fr 1.2fr;
+}
+
+.tv-benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.tv-benefit-card {
+    background: white;
+    padding: 3rem;
+    border-radius: 2rem;
+    border: 1px solid rgba(0, 0, 0, 0.03);
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.tv-benefit-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 30px 60px rgba(4, 28, 50, 0.08);
+    border-color: var(--secondary);
+}
+
+.benefit-icon-box {
+    width: 50px;
+    height: 50px;
+    background: var(--bg-light);
+    color: var(--secondary);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2rem;
+}
+
+.tv-benefit-card h3 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.tv-benefit-card p {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+}
+
+/* --- Job Cat List --- */
+.job-cat-list {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.job-cat-item {
+    background: white;
+    padding: 2.5rem 3.5rem;
+    border-radius: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid rgba(0, 0, 0, 0.04);
+    transition: all 0.4s ease;
+}
+
+.job-cat-item:hover {
+    background: var(--bg-light);
+    border-color: var(--secondary);
+    transform: translateX(10px);
+}
+
+.cat-info h3 {
+    font-size: 1.4rem;
+    margin-bottom: 0.25rem;
+}
+
+.cat-info span {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--secondary);
+    text-transform: uppercase;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+    .job-cat-item { padding: 2rem; text-align: center; flex-direction: column; gap: 1.5rem; }
+    .wwd-split-layout.invert { grid-template-columns: 1fr; }
+}

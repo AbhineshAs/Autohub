@@ -1,0 +1,60 @@
+.top-marquee-container {
+  width: 100%;
+  background: var(--bg-dark);
+  padding: 8px 0;
+  overflow: hidden;
+  position: relative;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  z-index: 1001;
+  /* Just above standard content, below MegaMenu */
+}
+
+.top-marquee-track {
+  display: flex;
+  white-space: nowrap;
+  width: fit-content;
+  animation: marqueeRight 40s linear infinite;
+}
+
+.top-marquee-item {
+  display: flex;
+  align-items: center;
+  font-family: var(--font-sans);
+  font-weight: 800;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  padding: 0 40px;
+  text-transform: uppercase;
+}
+
+.marquee-accent {
+  color: var(--secondary);
+  margin-right: 0.3em;
+}
+
+.marquee-base {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.marquee-divider {
+  margin-left: 40px;
+  color: var(--secondary);
+  opacity: 0.3;
+}
+
+@keyframes marqueeRight {
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* Optimization: Stop animation if user prefers reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .top-marquee-track {
+    animation: none;
+  }
+}

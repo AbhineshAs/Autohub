@@ -1,0 +1,112 @@
+/* Contact.css - Standardized Premium Layout */
+
+.contact-quick-info {
+    margin-top: 3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.q-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-weight: 700;
+}
+
+/* --- Form --- */
+.tv-contact-form {
+    background: white;
+    padding: 3.5rem;
+    border-radius: 2.5rem;
+    box-shadow: 0 40px 80px rgba(4, 28, 50, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+.tv-contact-form input, 
+.tv-contact-form textarea {
+    width: 100%;
+    padding: 1.25rem;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    background: var(--bg-light);
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.tv-contact-form input:focus, 
+.tv-contact-form textarea:focus {
+    outline: none;
+    border-color: var(--secondary);
+    background: white;
+    box-shadow: 0 0 0 4px rgba(0, 209, 255, 0.1);
+}
+
+.w-full { width: 100%; }
+
+/* --- Locations --- */
+.tv-locations-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.tv-location-card {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 2rem;
+    border: 1px solid rgba(0, 0, 0, 0.04);
+    transition: all 0.4s ease;
+}
+
+.tv-location-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--secondary);
+    box-shadow: 0 20px 40px rgba(0, 209, 255, 0.08);
+}
+
+.loc-header {
+    margin-bottom: 2rem;
+}
+
+.loc-header h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.25rem;
+}
+
+.loc-header span {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--secondary);
+    text-transform: uppercase;
+}
+
+.loc-body p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    color: var(--text-muted);
+    margin-bottom: 0.75rem;
+}
+
+.loc-body p svg {
+    margin-top: 4px;
+    flex-shrink: 0;
+    color: var(--secondary);
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+    .form-grid { grid-template-columns: 1fr; }
+    .tv-contact-form { padding: 2rem; }
+}

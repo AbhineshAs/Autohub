@@ -1,0 +1,80 @@
+.showroom-section {
+  padding: 4rem 1rem;
+  background-color: #f9fafb;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.showroom-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.showroom-header h2 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.showroom-header .sub {
+  font-size: 1.125rem;
+  color: #4b5563;
+}
+
+.gallery-grid {
+  display: grid;
+  /* Auto-responsive grid: creates as many columns as will fit, with a min-width of 300px */
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.gallery-item {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  aspect-ratio: 4 / 3; /* Uniform sizing for all images */
+  cursor: pointer;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+/* Zoom effect on hover */
+.gallery-item:hover img {
+  transform: scale(1.08); 
+}
+
+.caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 2rem 1rem 1rem;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+  color: #ffffff;
+  font-size: 1.125rem;
+  font-weight: 600;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  pointer-events: none; /* Let hover events pass through to the image */
+}
+
+/* Reveal caption on hover */
+.gallery-item:hover .caption {
+  opacity: 1;
+  transform: translateY(0);
+}

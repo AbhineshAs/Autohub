@@ -1,0 +1,344 @@
+/* Technologies.css - Reference Parity with Techversant */
+
+.technologies-page {
+    background: var(--bg-white);
+}
+
+/* --- Hero Section --- */
+.wwd-hero {
+    padding-top: 12rem;
+    padding-bottom: 6rem;
+    background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.hero-text h1 {
+    font-size: 4.5rem;
+    line-height: 1;
+    margin-bottom: 2rem;
+    background: linear-gradient(to right, var(--secondary) 0%, var(--primary) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 10px 20px rgba(0,0,0,0.1));
+}
+
+.rounded-office-frame {
+    position: relative;
+    border-radius: 4rem 4rem 4rem 15rem;
+    overflow: hidden;
+    box-shadow: 0 40px 100px rgba(0, 0, 0, 0.15);
+    border: 8px solid white;
+}
+
+.rounded-office-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* --- Why Choose Us --- */
+.why-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 6rem;
+    align-items: center;
+}
+
+.image-stack-wrapper {
+    position: relative;
+    padding-right: 3rem;
+    padding-bottom: 3rem;
+}
+
+.main-stack-img {
+    border-radius: 2rem;
+    overflow: hidden;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.main-stack-img img {
+    width: 100%;
+    display: block;
+}
+
+.overlay-accent {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 15px;
+    height: 15rem;
+    background: var(--secondary);
+    border-radius: 10px;
+    z-index: 1;
+}
+
+.features-check-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-top: 3rem;
+}
+
+.check-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--primary);
+}
+
+.check-icon {
+    width: 32px;
+    height: 32px;
+    background: rgba(0, 209, 255, 0.1);
+    color: var(--secondary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* --- Tech Grid --- */
+.tech-master-grid {
+    background: #f8fbff;
+    padding-bottom: 3rem !important;
+}
+
+.tech-category-group {
+    margin-bottom: 5rem;
+}
+
+.tech-category-group:last-child {
+    margin-bottom: 0;
+}
+
+.category-header {
+    margin-bottom: 4rem;
+}
+
+.cat-badge {
+    color: var(--secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 0.85rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.cat-title {
+    font-size: 2.8rem;
+    font-weight: 800;
+    color: var(--primary);
+    position: relative;
+    display: inline-block;
+}
+
+.scroll-fill-text {
+    background: linear-gradient(to right, var(--secondary) 0%, var(--secondary) 100%);
+    background-repeat: no-repeat;
+    background-size: 0% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: background-size 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+    background-color: var(--primary); /* Fallback/Base color */
+}
+
+.reveal-on-scroll.revealed .scroll-fill-text {
+    background-size: 100% 100%;
+}
+
+.tech-tiles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 1.5rem;
+}
+
+.tech-tile-card {
+    background: white;
+    padding: 2.5rem 1.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1.5rem;
+    transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    border: 1px solid rgba(0, 0, 0, 0.03);
+    position: relative;
+    overflow: hidden;
+}
+
+.tech-tile-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: linear-gradient(135deg, rgba(0,209,255,0.05) 0%, transparent 100%);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.tech-tile-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 30px 60px rgba(0, 209, 255, 0.15);
+    border-color: rgba(0, 209, 255, 0.3);
+}
+
+.tech-tile-card:hover::before {
+    opacity: 1;
+}
+
+.tile-icon-wrap {
+    flex-shrink: 0;
+}
+
+.tile-name {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+/* --- Consultation --- */
+.tv-consultation {
+    padding-top: 6rem !important;
+    padding-bottom: 6rem !important;
+    background: linear-gradient(135deg, var(--bg-dark) 0%, #062842 100%) !important;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.tv-consultation::after {
+    content: '';
+    position: absolute;
+    top: -50%; right: -20%; width: 60%; height: 200%;
+    background: radial-gradient(circle, rgba(0,209,255,0.05) 0%, transparent 70%);
+    rotate: -15deg;
+}
+
+.tv-consultation .section-title {
+    color: white !important;
+}
+
+.consult-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 4rem;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+.consult-visual {
+    height: 100%;
+}
+
+.consult-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 2rem;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+}
+
+.consult-form-wrap {
+    background: transparent;
+    padding: 0;
+    box-shadow: none;
+}
+
+.consult-form-wrap .section-header .tv-badge {
+    display: none;
+}
+
+.consult-form-wrap .section-title {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.compact-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+}
+
+.compact-form .form-group {
+    margin-bottom: 0;
+}
+
+.compact-form input, 
+.compact-form textarea {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    background: #f8f9fa;
+    border: 1px solid transparent;
+    border-radius: 0.4rem;
+    font-family: inherit;
+    transition: all 0.3s ease;
+    font-size: 0.9rem;
+}
+
+.compact-form textarea {
+    height: 45px;
+    resize: none;
+}
+
+.compact-form .btn {
+    grid-column: span 2;
+    padding: 0.8rem;
+}
+
+.compact-form input:focus, 
+.compact-form textarea:focus {
+    background: white;
+    border-color: var(--secondary);
+    outline: none;
+    box-shadow: 0 5px 15px rgba(0,209,255,0.05);
+}
+
+/* --- Responsive --- */
+@media (max-width: 1200px) {
+    .hero-grid, 
+    .why-grid, 
+    .consult-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 4rem;
+    }
+
+    .hero-text h1 { font-size: 3rem; }
+    
+    .features-check-grid {
+        justify-content: center;
+    }
+
+    .image-stack-wrapper {
+        max-width: 600px;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .tech-tiles-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .cat-title { font-size: 1.8rem; }
+    
+    .consult-form-wrap {
+        padding: 2rem;
+    }
+}

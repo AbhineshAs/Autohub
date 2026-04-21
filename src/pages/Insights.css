@@ -1,0 +1,133 @@
+/* Insights.css - Standardized Premium Layout */
+
+.tv-filter-bar {
+    padding: 1.5rem 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 80px;
+    z-index: 100;
+    backdrop-filter: blur(15px);
+}
+
+.filter-inner {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.filter-tag {
+    background: transparent;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    padding: 0.6rem 1.5rem;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-tag:hover {
+    border-color: var(--secondary);
+    color: var(--secondary);
+}
+
+.filter-tag.active {
+    background: var(--secondary);
+    color: var(--primary);
+    border-color: var(--secondary);
+    box-shadow: 0 10px 20px rgba(0, 209, 255, 0.2);
+}
+
+/* --- Stories Grid --- */
+.tv-stories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 3rem;
+}
+
+.tv-story-card {
+    background: white;
+    border-radius: 2rem;
+    overflow: hidden;
+    border: 1px solid rgba(0, 0, 0, 0.04);
+    transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    display: flex;
+    flex-direction: column;
+}
+
+.tv-story-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 40px 80px rgba(4, 28, 50, 0.08);
+    border-color: var(--secondary);
+}
+
+.story-img-wrap {
+    position: relative;
+    height: 240px;
+    overflow: hidden;
+}
+
+.story-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 1s ease;
+}
+
+.tv-story-card:hover .story-img-wrap img {
+    transform: scale(1.1);
+}
+
+.story-industry {
+    position: absolute;
+    top: 1.5rem;
+    left: 1.5rem;
+    background: var(--secondary);
+    color: var(--primary);
+    padding: 0.5rem 1.25rem;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.story-content {
+    padding: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.story-meta {
+    margin-bottom: 1.25rem;
+}
+
+.story-tech {
+    font-size: 0.8rem;
+    font-weight: 800;
+    color: var(--secondary);
+    text-transform: uppercase;
+}
+
+.story-content h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1.25rem;
+    line-height: 1.3;
+}
+
+.story-content p {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    margin-bottom: 2.5rem;
+    line-height: 1.6;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+    .tv-stories-grid { grid-template-columns: 1fr; }
+    .story-content { padding: 2rem; }
+}

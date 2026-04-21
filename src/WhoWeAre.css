@@ -1,0 +1,210 @@
+/* WhoWeAre.css - Autohub Inspired Overhaul */
+
+/* These components inherit the --primary and --secondary tokens from index.css */
+
+.award-visual-box {
+    position: relative;
+    padding: 2rem;
+}
+
+.trophy-img-bounce {
+    width: 100%;
+    max-width: 380px;
+    filter: drop-shadow(0 20px 50px rgba(0, 209, 255, 0.2));
+    animation: simpleFloat 6s ease-in-out infinite;
+}
+
+@keyframes simpleFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+.award-banner {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    padding: 1.5rem 2.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    min-width: 280px;
+}
+
+.award-banner .year {
+    display: block;
+    font-size: 2rem;
+    font-weight: 900;
+    color: var(--secondary);
+    line-height: 1;
+}
+
+.award-banner .title {
+    display: block;
+    font-weight: 800;
+    font-size: 0.9rem;
+    letter-spacing: 0.1em;
+    margin: 0.5rem 0;
+}
+
+.award-banner .sub {
+    display: block;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+/* --- Leadership Grid --- */
+.leadership-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2.5rem;
+}
+
+.leader-card-v2 {
+    text-align: center;
+    background: white;
+    padding: 3rem 2rem;
+    border-radius: 2rem;
+    transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    border: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+.leader-card-v2:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 30px 60px rgba(4, 28, 50, 0.06);
+    border-color: var(--secondary);
+}
+
+.leader-visual {
+    position: relative;
+    width: 180px;
+    height: 180px;
+    margin: 0 auto 2.5rem;
+}
+
+.portrait-arc {
+    position: absolute;
+    inset: -15px;
+    border: 2px solid var(--secondary);
+    border-radius: 50%;
+    opacity: 0.15;
+    transition: all 0.5s ease;
+}
+
+.leader-card-v2:hover .portrait-arc {
+    inset: -25px;
+    opacity: 0.4;
+    border-width: 4px;
+}
+
+.leader-portrait {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    overflow: hidden;
+    background: var(--bg-light);
+    border: 5px solid white;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+}
+
+.leader-portrait img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s ease;
+}
+
+.leader-card-v2:hover .leader-portrait img {
+    transform: scale(1.1);
+}
+
+.social-trigger {
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    width: 40px;
+    height: 40px;
+    background: var(--secondary);
+    color: var(--primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid white;
+    box-shadow: 0 5px 15px rgba(0, 209, 255, 0.3);
+}
+
+.leader-info-v2 h4 {
+    font-size: 1.4rem;
+    margin-bottom: 0.25rem;
+}
+
+.leader-info-v2 span {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* --- Clients Grid --- */
+.clients-logo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 2rem;
+}
+
+.client-logo {
+    height: 120px;
+    background: var(--bg-light);
+    border-radius: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: var(--text-muted);
+    opacity: 0.6;
+    transition: all 0.4s ease;
+}
+
+.client-logo:hover {
+    opacity: 1;
+    background: white;
+    color: var(--primary);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+    transform: translateY(-5px);
+}
+
+/* --- Partner Badges --- */
+.partner-badges-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.partner-badge-mini {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+}
+
+.badge-dot {
+    width: 8px;
+    height: 8px;
+    background: var(--secondary);
+    border-radius: 50%;
+}
+
+/* --- Responsive --- */
+@media (max-width: 1024px) {
+    .wwd-split-layout { grid-template-columns: 1fr; gap: 4rem; text-align: center; }
+    .val-pillars { display: inline-flex; text-align: left; }
+    .leader-visual { width: 140px; height: 140px; }
+    .partner-badges-grid { grid-template-columns: 1fr; }
+}
